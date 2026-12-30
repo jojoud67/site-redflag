@@ -1,0 +1,115 @@
+h1 { 
+	color: yellow;
+
+	}
+
+h2 { 
+	color: #a2eacb;
+	font-weight: bold;
+	}
+	
+hr	{
+	border: none;
+	border-top: 2px solid yellow;
+}
+
+	
+body {
+	background-color: #551fbd;
+}
+
+body {
+	color: #a2eacb;
+}
+
+.carte {
+	display: flex; 
+	align-items: center;
+	gap: 16px;
+}
+
+.carte img {
+	width: 180px;
+	height: auto;
+	object-fit: cover;
+	flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+	.carte {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}
+
+.styled {
+	border: 0;
+	line-height: 2.5;
+	padding: 0 20px;
+	font-size: 1rem;
+	text-align: center;
+	color:#551fbd;
+	text-shadow: 1px 1px 1px white;
+	border-radius: 10px; 
+	background-color: yellow;
+	background-image: linear-gradient(
+		to top left,
+		rgb(0 0 0 / 20%),
+		rgb(0 0 0 / 20%) 30%, 
+		transparent
+	);
+	box-shadow:
+		inset 2px 2px 3px rgb(255 255 255 / 60%),
+		inset -2px -2px 3px rgb(0 0 0 / 60%);
+}
+
+.styled:active {
+	box-shadow:
+		inset -2px -2px 3px rgb(255 255 255 / 60%)
+		inset 2px 2px 3px rgb(0 0 0 / 60%);
+}
+	
+.barre-fond {
+	width: 100%;
+	max-width: 360px;
+	height: 22px;
+	background: #a2eacb;
+	border-radius: 999px;
+	overflow: hidden;
+	margin-top: 12px;
+}
+
+.barre-remplissage {
+	width: 0%;
+	height: 100%;
+	background: yellow;
+	transition: width 0.5s ease;
+}
+
+body{
+	margin: 0;
+}
+
+#img-haut-droite {
+	position: absolute;
+	top: 5px;
+	right: 5px;
+	width: 200px;
+	height: auto;
+	z-index: 10;
+}
+
+.conteneur {
+	position: relative;
+	width: 100%
+	min-height: 300px
+}
+
+#img-bas-droite {
+	position: absolute;
+	bottom: 5px;
+	right: 5px;
+	width: 200px;
+	height: auto;
+	z-index: 10;
+}
